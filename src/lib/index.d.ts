@@ -1,0 +1,1 @@
+declare module 'crt-dojo';

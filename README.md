@@ -1,3 +1,15 @@
+<div align="center">
+    <img src="src/assets/logo_128.png">
+</div>
+
+---
+
+![GitHub Release](https://img.shields.io/github/v/release/thwbh/crt-dojo) ![Coverage](https://raw.githubusercontent.com/thwbh/crt-dojo/badges/jacoco.svg)
+
+# crt-dojo
+
+Retrofuturistic user interfaces that pack a punch.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
